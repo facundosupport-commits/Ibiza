@@ -1,5 +1,0 @@
-IBIZA — PROPUESTA BETA
-Ejecutar: descomprimir y abrir index.html, o en la carpeta: python3 -m http.server 8000
-Publicar: subir TODO el contenido de web/ a Netlify Drop, Cloudflare Pages o GitHub Pages.
-Ojo: "Pedir por WhatsApp", "Comprar online" y el botón flotante apuntan al WhatsApp y la tienda reales.
-Para quitar el cartel beta: borrar el div class="beta" en index.html.
