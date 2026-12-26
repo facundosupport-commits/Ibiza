@@ -1,0 +1,46 @@
+@font-face{font-family:"Big Shoulders Display";font-weight:800;font-display:swap;src:url(../vendor/big-shoulders-display-latin-800-normal.woff2)}
+@font-face{font-family:"Big Shoulders Display";font-weight:900;font-display:swap;src:url(../vendor/big-shoulders-display-latin-900-normal.woff2)}
+@font-face{font-family:"Archivo";font-weight:400;font-display:swap;src:url(../vendor/archivo-latin-400-normal.woff2)}
+@font-face{font-family:"Archivo";font-weight:500;font-display:swap;src:url(../vendor/archivo-latin-500-normal.woff2)}
+@font-face{font-family:"Archivo";font-weight:600;font-display:swap;src:url(../vendor/archivo-latin-600-normal.woff2)}
+:root{--bg:#101010;--surface:#1a1a1a;--surface2:#242424;--line:#343434;--text:#F4F3EF;--muted:#9a9a95;--steel:#B5B5B0;--sun:#F4F3EF;--brush:var(--display)}
+.logo{font-weight:900;text-transform:uppercase;letter-spacing:.22em;font-size:1.6rem}
+.bar{background:rgb(16 16 16/.92);transition:background .3s,border-color .3s}.bar.top{border-color:transparent}
+.pill,.chips button,.tabs button,.sz,.paymode button,.search,.badge,.prices .off{border-radius:2px}
+.pill{letter-spacing:.08em;text-transform:uppercase;font-size:.8rem}
+.pill.sun,.count,.badge,.prices .off,.fab{color:#101010}
+.fab{box-shadow:0 8px 24px -10px #000}
+.heart.on svg{fill:#F4F3EF;stroke:#F4F3EF}
+.hint,.transfer,.row .off2{color:var(--text)}
+.ticker{background:#F4F3EF;color:#101010;font-size:1.05rem;letter-spacing:.14em}.ticker span::after{background:#101010;width:6px;height:6px}
+.hero,.shade~x{background:#101010}.shade{background:linear-gradient(to top,#101010 8%,rgb(16 16 16/.75) 40%,transparent 72%)}
+.hslide img{filter:saturate(.9)}
+.cat{--surface:#fff;--line:#d4d3ce;--text:#101010;--muted:#666662;background:#F4F3EF;color:var(--text)}
+.cat .chips button[aria-pressed=true]{background:#101010;color:#fff;border-color:#101010}
+.cat .heart{background:rgb(16 16 16/.7)}.cat .badge{background:#101010;color:#fff}
+.cat :focus-visible,.close-sec :focus-visible{outline-color:#101010}
+.pc{border-radius:0;background:none;padding:0}.pc-art{border-radius:2px}
+.pc-info{border-top:1px solid var(--line);padding-top:10px}.pc-info small{text-transform:uppercase;letter-spacing:.14em;font-size:.68rem}
+.pc-info .go{color:var(--text);text-decoration:underline;text-underline-offset:5px}
+.track,.res,.form,.look-side,.bcard,.line .th{border-radius:3px}
+.story{border-top:1px solid var(--line)}
+.ghost{color:rgb(255 255 255/.035)}
+.pay{--line:#cbcac4;background:#B5B5B0;color:#101010}.pay-grid,.pay-grid div{border-color:#77776f!important}
+.pay-grid strong,.pay-grid span{color:#101010}
+.close-sec{background:#F4F3EF;color:#101010}.close-sec .pill.sun,.contact .pill.navy{background:#101010;color:#fff}
+.giant{color:#101010}.foot{background:#101010;color:#B5B5B0}
+.beta{position:fixed;left:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:54;background:#101010;color:#F4F3EF;border:1px solid #555;font:600 10px var(--body);letter-spacing:.16em;padding:6px 9px;pointer-events:none}
+@media(min-width:900px){.pc{padding:0}.pc:nth-child(2){margin-top:48px}.hslide img{border-radius:3px}.story .inner{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}.story.flip .inner{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}}
+html.gsap .hero h1 .ln span,html.gsap .hslide.on img{animation:none}
+.drawer{background:#101010}
+/* motion v2 */
+html.gsap .hslide{transition:opacity 0s .9s}html.gsap .hslide.on{transition-delay:0s;z-index:1}.shade{z-index:1}
+html.gsap .pc-art img{transition:opacity .45s}html.gsap .drawer{transition:none}
+.mk{display:block;overflow:hidden;padding:.06em 0;margin:-.06em 0}.mk>span{display:block}
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding:.06em 0;margin:-.06em 0}.w>span{display:inline-block}
+button,.pill{scale:1}button:active,.pill:active{scale:.96}
+.pill.sun:hover{box-shadow:0 14px 24px -14px #000}
+.pc-info .go::after{content:" →";display:inline-block;transition:translate .3s}.pc:hover .go::after{translate:6px}
+.pc.peek img.b{opacity:1}
+.gdots i{border-radius:2px;transition:width .35s,background .35s}.gdots i.on{width:28px;transform:none}
+.ring{position:absolute;inset:0;border:1px solid currentColor;border-radius:50%;pointer-events:none}
